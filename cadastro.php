@@ -92,6 +92,14 @@
                         disabled required
                     >
                 </div>
+                <div class="grupo-input">
+                     <label for="localidade">Cidade</label>
+                     <input type="text" id="localidade" name="localidade" placeholder="preenchido automaticamente" disabled required>              
+            </div>
+            <div class="grupo-input">
+                     <label for="uf">Estado</label>
+                     <input type="text" id="uf" name="uf" placeholder="preenchido automaticamente" disabled required>            
+            </div>
                 <div class="linha-dupla"></div>
             </fieldset>
             <button type="submit" class="btn-sustentavel btn-bloco btn-grande">Cadastrar</button>

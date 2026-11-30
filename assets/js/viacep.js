@@ -42,12 +42,31 @@ if (campoCep) {
     const campoLocalidade = document.getElementById('localidade');
     const campoUf = document.getElementById('uf');
     const cepStatus = document.getElementById('cep-status');
+    const btnEnviar = document.querySelector('#form-cadastro button[type="submit"]');
 
-    function limparCamposEndereco() {
+    /*function limparCamposEndereco() {
         campoLogradouro.value = '';
         campoBairro.value = '';
         campoLocalidade.value = '';
         campoUf.value = '';
+    }*/
+
+    const camposEndereco = [campoLogradouro, campoBairro, campoLocalidade, campoUf];
+
+    function limparCampoEndereco() {
+        camposEndereco.forEach((campo) => { 
+            campo.value = '';
+        });
+    }
+
+    function alternarCarregamento(carregando) {
+        camposEndereco.forEach(campo => {
+            campo.ariaReadOnly = carregando;
+            campo.classList.toggle('campo-carregando', carregando);
+        });
+        if (btnEnviar) {
+            btnEnviar.disabled = carregando;
+        }
     }
 
     campoCep.addEventListener('blur', async () => {   
@@ -79,7 +98,13 @@ if (campoCep) {
     cepStatus.classList.remove('texto-erro');
     cepStatus.classList.remove('input-erro');
     cepStatus.classList.add('input-sucesso');
-    
+
+    animarCamposPreenchidos();
+
+    if(campoLogradouro.value === '') {
+        campoLogradouro.focus();
+    }
+
     });
 
 }

@@ -1,0 +1,8 @@
+# Ignorar arquivos de configuração de Banco de Dados e do sistema
+
+config/conexao.php
+config/conexao_exemplo.php
+
+.DS_Store
+Thumbs.db
+.vscode/
