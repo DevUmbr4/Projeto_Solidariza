@@ -52,8 +52,19 @@
             </article>
             <article class="card-campanha">
                 <span class="badge-status ativa">Ativa</span>
-                <h4></h4>
-                <p class="descricao-campanha"></p>
+                <h4>Cesta básica solidaria</h4>
+                <p class="descricao-campanha">Doe alimentos não perecíveis e itens de higiene para montagem de cestas destinadas a comunidade local.</p>
+                <div class="rodape-card">
+                    <a href="cadastro.php" class="btn-bloco btn-sustentavel">Quero doar</a>
+                </div>
+            </article>
+            <article class="card-campanha">
+                <span class="badge-status ativa">Ativa</span>
+                <h4>Móveis que transformam</h4>
+                <p class="descricao-campanha">Doe móveis usados e eletrodomésticos em bom estado.</p>
+                <div class="rodape-card">
+                    <a href="cadastro.php" class="btn-bloco btn-sustentavel">Quero doar</a>
+                </div>
             </article>
         </div>
     </section>

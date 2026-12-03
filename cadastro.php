@@ -109,5 +109,5 @@
 </main>
 
 
-
+<script src="./assets/js/viacep.js"></script>
 <?php include_once 'includes/footer.php'; ?>

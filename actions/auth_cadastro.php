@@ -1,5 +1,10 @@
 <?php
 
+// echo'<pre>';
+// print_r($_POST);
+// echo'</pre>';
+// exit;
+
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header('Location: ../cadastro.php');
     exit;
@@ -17,11 +22,6 @@ $logradouro = trim($_POST['logradouro'] ?? '');
 $bairro = trim($_POST['bairro'] ?? '');
 $numero = trim($_POST['numero'] ?? '');
 $uf = strtoupper(trim($_POST['uf'] ?? ''));
-
-echo'<h1>';
-print_r($_POST);
-echo'</h1>';
-exit;
 
 if (!$_nome || !$email || !$senha || !$confirmar_senha || !$cep || !$logradouro || !$bairro || !$cidade || !$uf) {
     header('Location: ../cadastro.php?erro=campos_obrigatorios');
